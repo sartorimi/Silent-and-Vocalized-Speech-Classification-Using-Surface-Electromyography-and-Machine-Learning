@@ -14,7 +14,6 @@ Communication impairments caused by conditions such as laryngectomies, tracheost
 .
 ├── dimensionality_reduction.py   # PCA, UMAP and t-SNE visualization of the feature space
 ├── classification.py             # Feature extraction, feature ablation, and LOSO/LOTO classification pipeline
-├── requirements.txt
 └── README.md
 ```
 
